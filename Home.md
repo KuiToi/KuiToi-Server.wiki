@@ -1,1 +1,1 @@
-Welcome to the KuiToi-Server wiki!
+Wiki Moved -> [docs/](../tree/Stable/docs)
