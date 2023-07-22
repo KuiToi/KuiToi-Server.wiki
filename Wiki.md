@@ -1,1 +1,1 @@
-Wiki Moved -> [docs/](/docs)
+Wiki Moved -> [docs/](docs)
