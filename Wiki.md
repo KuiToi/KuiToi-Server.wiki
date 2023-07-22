@@ -1,0 +1,1 @@
+Wiki Moved -> [docs/](/docs)
